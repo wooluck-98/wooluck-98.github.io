@@ -2,7 +2,7 @@
   category: "Award"
   title: "[Best all-round performance] EEG/EMG Foundation Challenge 2026"
   organization: "NeurIPS 2026 Competition Track · Brain and Body Workshop"
-  description: "As a member of KU_MAILAB, I received Yneuro’s cross-track award for our team’s combined performance. Team rankings were 5th in Track 1 (EEG-to-Image), 13th in Track 2 (BCI Decoding), and 12th in Track 3 (Sleep Onset Detection)."
+  description: "As a member of KU_MAILAB, I received Yneuro’s cross-track award for our team’s combined performance. We placed 5th in Track 1 (EEG-to-Image, top ≈3.0%), 13th in Track 2 (BCI Decoding, top ≈4.3%), and 12th in Track 3 (Sleep Onset Detection, top ≈5.8%). These estimates use our certified ranks and the 168, 299, and 206 distinct teams we counted on the <a href='https://github.com/neural-interfaces26/neural-interfaces26.github.io/blob/f1549807c204228e0848e2d1d1592e1140de5367/exports/leaderboard/leaderboard.csv'>sealed leaderboards</a>, respectively."
   url: "https://neural-interfaces26.github.io/prizes.html"
   certificate_url: "/assets/certificates/neurips-2026-eeg-emg-winners-certificate.pdf"
 

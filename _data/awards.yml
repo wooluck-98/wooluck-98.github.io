@@ -1,9 +1,9 @@
 - year: "2026.12"
   category: "Award"
-  title: "[Best all-round performance] EEG/EMG Foundation Challenge"
-  organization: "Brain and Body Workshop at NeurIPS 2026"
-  description: "KU_MAILAB placed 5th of 168 (top 3.0%) in Track 1 (EEG-to-Image), 15th of 299 (top 5.0%) in Track 2 (BCI Decoding), and 13th of 206 (top 6.3%) in Track 3 (Sleep Onset)."
-  url: "https://github.com/neural-interfaces26/neural-interfaces26.github.io/blob/f1549807c204228e0848e2d1d1592e1140de5367/exports/leaderboard/leaderboard.csv"
+  title: "[Best all-round performance] EEG/EMG Foundation Challenge 2026"
+  organization: "NeurIPS 2026 Competition Track · Brain and Body Workshop"
+  description: "As a member of KU_MAILAB, I received Yneuro’s cross-track award for our team’s combined performance. Team rankings were 5th in Track 1 (EEG-to-Image), 13th in Track 2 (BCI Decoding), and 12th in Track 3 (Sleep Onset Detection)."
+  url: "https://neural-interfaces26.github.io/prizes.html"
 
 - year: "2026.03"
   category: "Award"

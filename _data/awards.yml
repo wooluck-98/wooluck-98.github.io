@@ -4,6 +4,7 @@
   organization: "NeurIPS 2026 Competition Track · Brain and Body Workshop"
   description: "As a member of KU_MAILAB, I received Yneuro’s cross-track award for our team’s combined performance. Team rankings were 5th in Track 1 (EEG-to-Image), 13th in Track 2 (BCI Decoding), and 12th in Track 3 (Sleep Onset Detection)."
   url: "https://neural-interfaces26.github.io/prizes.html"
+  certificate_url: "/assets/certificates/neurips-2026-eeg-emg-winners-certificate.pdf"
 
 - year: "2026.03"
   category: "Award"

@@ -31,6 +31,9 @@
               </p>
               {% endif %}
               {% if award.description %}<p>{{ award.description }}</p>{% endif %}
+              {% if award.certificate_url %}
+              <p><a href="{{ award.certificate_url | relative_url }}" target="_blank" rel="noopener">Winner’s Certificate (PDF)</a></p>
+              {% endif %}
             </li>
             {% endfor %}
           </ul>

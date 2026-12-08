@@ -1,3 +1,10 @@
+- year: "2026.12"
+  category: "Award"
+  title: "[Best all-round performance] EEG/EMG Foundation Challenge"
+  organization: "Brain and Body Workshop at NeurIPS 2026"
+  description: "KU_MAILAB placed 5th of 168 in EEG-to-Image (top 3.0%), 15th of 299 in BCI Decoding (top 5.0%), and 13th of 206 in Sleep Onset (top 6.3%)."
+  url: "https://github.com/neural-interfaces26/neural-interfaces26.github.io/blob/f1549807c204228e0848e2d1d1592e1140de5367/exports/leaderboard/leaderboard.csv"
+
 - year: "2026.03"
   category: "Award"
   title: "[Honorable Mention in AI & Agents] CroSS: Cross-subject Visual Brain Decoding via Soft Alignment and Subject-aware Batch Normalization"
